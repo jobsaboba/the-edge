@@ -906,14 +906,14 @@
         {
           "horse": "Ben Cruachan",
           "trainer": "P Hobbs & J White",
-          "jockey": "Ben Jones",
+          "jockey": "Sean Houlihan",
           "odds": "8/1",
           "dec": 9.0,
           "pos": 0,
           "rank": 6,
           "last_ran": 40,
           "t14": "2/8",
-          "jc": null,
+          "jc": "0/1",
           "pick": false
         },
         {
