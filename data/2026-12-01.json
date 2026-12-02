@@ -5710,7 +5710,7 @@
       "last_ran": 30,
       "t14": "10/24",
       "jc": "2/3",
-      "res": "PENDING"
+      "res": "VOID"
     }
   ],
   "combos": [
@@ -5722,11 +5722,11 @@
           "meeting": "Clonmel",
           "horse": "Absurde",
           "odds": "6/5",
-          "res": "PENDING"
+          "res": "VOID"
         }
       ],
       "dec": 2.2,
-      "res": "PENDING",
+      "res": "NR",
       "stake": null,
       "ret": null
     }
@@ -5736,9 +5736,9 @@
     "lines": 1,
     "won": 0,
     "lost": 0,
-    "nr": 0,
+    "nr": 1,
     "skip": 0,
-    "pending": 1
+    "pending": 0
   },
   "money": {
     "bank_start": 64.78,
