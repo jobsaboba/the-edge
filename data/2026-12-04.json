@@ -5578,7 +5578,7 @@
       "last_ran": 44,
       "t14": "6/24",
       "jc": "6/13",
-      "res": "PENDING"
+      "res": "VOID"
     },
     {
       "time": "15:08",
@@ -5593,7 +5593,7 @@
       "last_ran": 26,
       "t14": "6/24",
       "jc": "6/13",
-      "res": "PENDING"
+      "res": "VOID"
     }
   ],
   "combos": [
@@ -5605,11 +5605,11 @@
           "meeting": "Uttoxeter",
           "horse": "Scorpio Rising",
           "odds": "9/2",
-          "res": "PENDING"
+          "res": "VOID"
         }
       ],
       "dec": 5.5,
-      "res": "PENDING",
+      "res": "NR",
       "stake": null,
       "ret": null
     },
@@ -5621,11 +5621,11 @@
           "meeting": "Uttoxeter",
           "horse": "Built By Rossies",
           "odds": "14/1",
-          "res": "PENDING"
+          "res": "VOID"
         }
       ],
       "dec": 15.0,
-      "res": "PENDING",
+      "res": "NR",
       "stake": null,
       "ret": null
     },
@@ -5637,18 +5637,18 @@
           "meeting": "Uttoxeter",
           "horse": "Scorpio Rising",
           "odds": "9/2",
-          "res": "PENDING"
+          "res": "VOID"
         },
         {
           "time": "15:08",
           "meeting": "Uttoxeter",
           "horse": "Built By Rossies",
           "odds": "14/1",
-          "res": "PENDING"
+          "res": "VOID"
         }
       ],
       "dec": 82.5,
-      "res": "PENDING",
+      "res": "NR",
       "stake": null,
       "ret": null
     }
@@ -5658,9 +5658,9 @@
     "lines": 3,
     "won": 0,
     "lost": 0,
-    "nr": 0,
+    "nr": 3,
     "skip": 0,
-    "pending": 3
+    "pending": 0
   },
   "money": {
     "bank_start": 64.78,
