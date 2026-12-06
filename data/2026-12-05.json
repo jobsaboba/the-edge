@@ -6913,7 +6913,7 @@
       "last_ran": 24,
       "t14": "6/22",
       "jc": "2/4",
-      "res": "PENDING"
+      "res": "VOID"
     }
   ],
   "combos": [
@@ -6925,11 +6925,11 @@
           "meeting": "Aintree",
           "horse": "Wandering Ego",
           "odds": "2/1",
-          "res": "PENDING"
+          "res": "VOID"
         }
       ],
       "dec": 3.0,
-      "res": "PENDING",
+      "res": "NR",
       "stake": null,
       "ret": null
     }
@@ -6939,9 +6939,9 @@
     "lines": 1,
     "won": 0,
     "lost": 0,
-    "nr": 0,
+    "nr": 1,
     "skip": 0,
-    "pending": 1
+    "pending": 0
   },
   "money": {
     "bank_start": 64.78,
