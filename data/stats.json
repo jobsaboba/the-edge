@@ -25,7 +25,7 @@
     "lines": 241,
     "won": 72,
     "lost": 169,
-    "nr": 117,
+    "nr": 118,
     "staked": 121.9,
     "returned": 176.68,
     "bank": 64.78,
@@ -2815,6 +2815,14 @@
     "2026-12-08": {
       "picks": 1,
       "lines": 1,
+      "won": 0,
+      "staked": 0.0,
+      "returned": 0.0,
+      "bank_after": 64.78
+    },
+    "2026-12-09": {
+      "picks": 0,
+      "lines": 0,
       "won": 0,
       "staked": 0.0,
       "returned": 0.0,
