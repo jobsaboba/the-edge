@@ -4125,7 +4125,7 @@
       "last_ran": 24,
       "t14": "3/12",
       "jc": "3/15",
-      "res": "PENDING"
+      "res": "VOID"
     }
   ],
   "combos": [
@@ -4137,11 +4137,11 @@
           "meeting": "Carlisle",
           "horse": "Iron Bridge",
           "odds": "10/1",
-          "res": "PENDING"
+          "res": "VOID"
         }
       ],
       "dec": 11.0,
-      "res": "PENDING",
+      "res": "NR",
       "stake": null,
       "ret": null
     }
@@ -4151,9 +4151,9 @@
     "lines": 1,
     "won": 0,
     "lost": 0,
-    "nr": 0,
+    "nr": 1,
     "skip": 0,
-    "pending": 1
+    "pending": 0
   },
   "money": {
     "bank_start": 64.78,
