@@ -212,14 +212,14 @@
         {
           "horse": "All Shall Be Well",
           "trainer": "Jack Jones",
-          "jockey": "H Crouch",
+          "jockey": "Jason Watson",
           "odds": "10/1",
           "dec": 11.0,
           "pos": 0,
           "rank": 5,
           "last_ran": 64,
           "t14": "2/10",
-          "jc": "1/6",
+          "jc": "2/15",
           "pick": false
         },
         {
@@ -801,14 +801,14 @@
         {
           "horse": "Able Astra",
           "trainer": "C G Cox",
-          "jockey": "H Crouch",
+          "jockey": "Harry Davies",
           "odds": "9/2",
           "dec": 5.5,
           "pos": 0,
           "rank": 3,
           "last_ran": 50,
           "t14": "0/6",
-          "jc": "1/6",
+          "jc": "3/18",
           "pick": false
         },
         {
