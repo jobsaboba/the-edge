@@ -1184,7 +1184,7 @@
       "meeting": "Ayr",
       "name": "RMG Proudly Supports Teenage Cancer Trust EBF Mares' 'National Hunt' Novices' Hurdle (GBB Race)",
       "race_id": 953591,
-      "settled": false,
+      "settled": true,
       "distance": "2m 5f 91y",
       "race_class": "4",
       "going": null,
@@ -1195,9 +1195,9 @@
           "horse": "Galatrona",
           "trainer": "C E Longsdon",
           "jockey": "B S Hughes",
-          "odds": "4/11",
-          "dec": 1.3636363636363638,
-          "pos": 0,
+          "odds": "1/14",
+          "dec": 1.0714285714285714,
+          "pos": 1,
           "rank": 1,
           "last_ran": 29,
           "t14": "4/9",
@@ -1208,9 +1208,9 @@
           "horse": "Boston Queen",
           "trainer": "W Young Jnr",
           "jockey": "Conor Rabbitt",
-          "odds": "33/1",
-          "dec": 34.0,
-          "pos": 0,
+          "odds": "50/1",
+          "dec": 51.0,
+          "pos": 4,
           "rank": 4,
           "last_ran": 35,
           "t14": null,
@@ -1221,9 +1221,9 @@
           "horse": "Loveatfirstglance",
           "trainer": "Ruth Jefferson",
           "jockey": "Jamie Hamilton",
-          "odds": "4/1",
-          "dec": 5.0,
-          "pos": 0,
+          "odds": "9/1",
+          "dec": 10.0,
+          "pos": 3,
           "rank": 2,
           "last_ran": 585,
           "t14": null,
@@ -1234,9 +1234,9 @@
           "horse": "Miss Mac",
           "trainer": "I Jardine",
           "jockey": "Sean Quinlan",
-          "odds": "7/1",
-          "dec": 8.0,
-          "pos": 0,
+          "odds": "22/1",
+          "dec": 23.0,
+          "pos": 2,
           "rank": 3,
           "last_ran": 611,
           "t14": "0/8",
@@ -5965,13 +5965,13 @@
       "horse": "Galatrona",
       "trainer": "C E Longsdon",
       "jockey": "B S Hughes",
-      "odds": "4/11",
-      "dec": 1.3636363636363638,
+      "odds": "1/14",
+      "dec": 1.0714285714285714,
       "rank": 1,
       "last_ran": 29,
       "t14": "4/9",
       "jc": "2/3",
-      "res": "PENDING"
+      "res": "WIN"
     }
   ],
   "combos": [
@@ -5982,30 +5982,37 @@
           "time": "13:48",
           "meeting": "Ayr",
           "horse": "Galatrona",
-          "odds": "4/11",
-          "res": "PENDING"
+          "odds": "1/14",
+          "res": "WIN"
         }
       ],
-      "dec": 1.36,
-      "res": "PENDING",
-      "stake": null,
-      "ret": null
+      "dec": 1.07,
+      "res": "WIN",
+      "stake": 0.64,
+      "ret": 0.68
     }
   ],
   "score": {
     "picks": 1,
     "lines": 1,
-    "won": 0,
+    "won": 1,
     "lost": 0,
     "nr": 0,
     "skip": 0,
-    "pending": 1
+    "pending": 0
   },
   "money": {
     "bank_start": 64.13,
-    "staked": 0.0,
-    "returned": 0.0,
-    "bank_after": 64.13
+    "staked": 0.64,
+    "returned": 0.68,
+    "bank_after": 64.17
   },
-  "by_size": {}
+  "by_size": {
+    "1": {
+      "n": 1,
+      "returned": 0.68,
+      "staked": 0.64,
+      "won": 1
+    }
+  }
 }
