@@ -22,24 +22,24 @@
   "season": {
     "days": 116,
     "picks": 207,
-    "lines": 244,
+    "lines": 245,
     "won": 74,
-    "lost": 170,
+    "lost": 171,
     "nr": 121,
-    "staked": 123.83,
+    "staked": 124.48,
     "returned": 178.88,
-    "bank": 65.05,
-    "roi": 44.5
+    "bank": 64.4,
+    "roi": 43.7
   },
   "by_size": [
     {
       "size": "Singles",
       "key": 1,
-      "lines": 157,
+      "lines": 158,
       "won": 60,
-      "staked": 80.1,
+      "staked": 80.75,
       "returned": 113.55,
-      "roi": 41.8
+      "roi": 40.6
     },
     {
       "size": "Doubles",
@@ -72,7 +72,7 @@
     "2026-09": 3.5,
     "2026-10": -1.2,
     "2026-11": 10.23,
-    "2026-12": 0.27
+    "2026-12": -0.38
   },
   "best_day": {
     "date": "2026-11-06",
@@ -2960,9 +2960,9 @@
       "picks": 2,
       "lines": 3,
       "won": 0,
-      "staked": 0.0,
+      "staked": 0.65,
       "returned": 0.0,
-      "bank_after": 65.05
+      "bank_after": 64.4
     }
   }
 }

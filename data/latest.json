@@ -3431,7 +3431,7 @@
       "meeting": "Newbury",
       "name": "Coral 'Pipped-At-The Post' Payouts Novices' Limited Handicap Chase (GBB Race)",
       "race_id": 955511,
-      "settled": false,
+      "settled": true,
       "distance": "2m 6f 93y",
       "race_class": "3",
       "going": "Good",
@@ -3444,7 +3444,7 @@
           "jockey": "Sam Twiston-Davies",
           "odds": "3/1",
           "dec": 4.0,
-          "pos": 0,
+          "pos": 2,
           "rank": 3,
           "last_ran": 17,
           "t14": "3/7",
@@ -3457,7 +3457,7 @@
           "jockey": "Elliott England",
           "odds": "14/1",
           "dec": 15.0,
-          "pos": 0,
+          "pos": 5,
           "rank": 6,
           "last_ran": 24,
           "t14": "3/17",
@@ -3483,7 +3483,7 @@
           "jockey": "James Bowen",
           "odds": "11/8",
           "dec": 2.375,
-          "pos": 0,
+          "pos": 1,
           "rank": 1,
           "last_ran": 18,
           "t14": "4/10",
@@ -3496,7 +3496,7 @@
           "jockey": "G Sheehan",
           "odds": "3/1",
           "dec": 4.0,
-          "pos": 0,
+          "pos": 3,
           "rank": 4,
           "last_ran": 24,
           "t14": "0/8",
@@ -3509,7 +3509,7 @@
           "jockey": "Ben Jones",
           "odds": "17/2",
           "dec": 9.5,
-          "pos": 0,
+          "pos": 4,
           "rank": 5,
           "last_ran": 30,
           "t14": "3/17",
@@ -3954,8 +3954,8 @@
           "horse": "Double Powerful",
           "trainer": "N P Mulholland",
           "jockey": "R P McLernon",
-          "odds": "5/2",
-          "dec": 3.5,
+          "odds": "6/4",
+          "dec": 2.5,
           "pos": 0,
           "rank": 1,
           "last_ran": 44,
@@ -3967,10 +3967,10 @@
           "horse": "Outlaw Peter",
           "trainer": "P F Nicholls",
           "jockey": "Sam Twiston-Davies",
-          "odds": "8/1",
-          "dec": 9.0,
+          "odds": "12/1",
+          "dec": 13.0,
           "pos": 0,
-          "rank": 5,
+          "rank": 8,
           "last_ran": 46,
           "t14": "3/7",
           "jc": "3/11",
@@ -3980,8 +3980,8 @@
           "horse": "Henry's Friend",
           "trainer": "B Pauling",
           "jockey": "Ben Jones",
-          "odds": "8/1",
-          "dec": 9.0,
+          "odds": "9/2",
+          "dec": 5.5,
           "pos": 0,
           "rank": 4,
           "last_ran": 38,
@@ -3993,10 +3993,10 @@
           "horse": "Laurens Bay",
           "trainer": "Jamie Snowden",
           "jockey": "G Sheehan",
-          "odds": "7/1",
-          "dec": 8.0,
+          "odds": "5/2",
+          "dec": 3.5,
           "pos": 0,
-          "rank": 3,
+          "rank": 2,
           "last_ran": 31,
           "t14": "7/16",
           "jc": "0/3",
@@ -4009,7 +4009,7 @@
           "odds": "3/1",
           "dec": 4.0,
           "pos": 0,
-          "rank": 2,
+          "rank": 3,
           "last_ran": 24,
           "t14": "1/9",
           "jc": null,
@@ -4019,10 +4019,10 @@
           "horse": "King's Threshold",
           "trainer": "Miss E C Lavelle",
           "jockey": "C J Todd",
-          "odds": "10/1",
-          "dec": 11.0,
+          "odds": "11/2",
+          "dec": 6.5,
           "pos": 0,
-          "rank": 8,
+          "rank": 5,
           "last_ran": 31,
           "t14": "0/8",
           "jc": "0/2",
@@ -6743,7 +6743,7 @@
       "last_ran": 17,
       "t14": "3/7",
       "jc": "3/11",
-      "res": "PENDING"
+      "res": "LOSE"
     },
     {
       "time": "14:22",
@@ -6752,9 +6752,9 @@
       "horse": "Outlaw Peter",
       "trainer": "P F Nicholls",
       "jockey": "Sam Twiston-Davies",
-      "odds": "8/1",
-      "dec": 9.0,
-      "rank": 5,
+      "odds": "12/1",
+      "dec": 13.0,
+      "rank": 8,
       "last_ran": 46,
       "t14": "3/7",
       "jc": "3/11",
@@ -6770,12 +6770,12 @@
           "meeting": "Newbury",
           "horse": "Quebecois",
           "odds": "3/1",
-          "res": "PENDING"
+          "res": "LOSE"
         }
       ],
       "dec": 4.0,
-      "res": "PENDING",
-      "stake": null,
+      "res": "LOSE",
+      "stake": 0.65,
       "ret": null
     },
     {
@@ -6785,11 +6785,11 @@
           "time": "14:22",
           "meeting": "Newbury",
           "horse": "Outlaw Peter",
-          "odds": "8/1",
+          "odds": "12/1",
           "res": "PENDING"
         }
       ],
-      "dec": 9.0,
+      "dec": 13.0,
       "res": "PENDING",
       "stake": null,
       "ret": null
@@ -6802,17 +6802,17 @@
           "meeting": "Newbury",
           "horse": "Quebecois",
           "odds": "3/1",
-          "res": "PENDING"
+          "res": "LOSE"
         },
         {
           "time": "14:22",
           "meeting": "Newbury",
           "horse": "Outlaw Peter",
-          "odds": "8/1",
+          "odds": "12/1",
           "res": "PENDING"
         }
       ],
-      "dec": 36.0,
+      "dec": 52.0,
       "res": "PENDING",
       "stake": null,
       "ret": null
@@ -6822,16 +6822,23 @@
     "picks": 2,
     "lines": 3,
     "won": 0,
-    "lost": 0,
+    "lost": 1,
     "nr": 0,
     "skip": 0,
-    "pending": 3
+    "pending": 2
   },
   "money": {
     "bank_start": 65.05,
-    "staked": 0.0,
+    "staked": 0.65,
     "returned": 0.0,
-    "bank_after": 65.05
+    "bank_after": 64.4
   },
-  "by_size": {}
+  "by_size": {
+    "1": {
+      "n": 1,
+      "returned": 0.0,
+      "staked": 0.65,
+      "won": 0
+    }
+  }
 }
