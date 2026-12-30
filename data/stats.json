@@ -2963,6 +2963,14 @@
       "staked": 1.94,
       "returned": 0.0,
       "bank_after": 63.11
+    },
+    "2026-12-30": {
+      "picks": 0,
+      "lines": 0,
+      "won": 0,
+      "staked": 0.0,
+      "returned": 0.0,
+      "bank_after": 63.11
     }
   }
 }
