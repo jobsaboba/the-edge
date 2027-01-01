@@ -3159,14 +3159,14 @@
         {
           "horse": "Caramay",
           "trainer": "W Muir & C Grassick",
-          "jockey": "Marco Ghiani",
+          "jockey": "Lewis Edmunds",
           "odds": "12/1",
           "dec": 13.0,
           "pos": 0,
           "rank": 6,
           "last_ran": 205,
           "t14": "0/2",
-          "jc": "1/20",
+          "jc": "1/9",
           "pick": false
         },
         {
@@ -3833,7 +3833,7 @@
       "settled": false,
       "distance": "2m 4f 42y",
       "race_class": "3",
-      "going": "Good to Soft (Good in places)",
+      "going": "Good to Soft",
       "age": "5YO plus",
       "has_handicap": true,
       "runners": [
@@ -4350,14 +4350,14 @@
         {
           "horse": "One Smack Mac",
           "trainer": "J A Osborne",
-          "jockey": "William Carver",
+          "jockey": "Callum Shepherd",
           "odds": "3/1",
           "dec": 4.0,
           "pos": 0,
           "rank": 2,
           "last_ran": 16,
           "t14": "0/2",
-          "jc": "0/2",
+          "jc": "1/13",
           "pick": false
         }
       ]
@@ -5890,7 +5890,7 @@
       "settled": false,
       "distance": "3m 60y",
       "race_class": "5",
-      "going": "Good to Soft (Good in places)",
+      "going": "Good to Soft",
       "age": "5YO plus",
       "has_handicap": true,
       "runners": [
