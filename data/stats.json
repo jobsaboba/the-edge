@@ -20,12 +20,12 @@
     "all stats walk-forward — only the days BEFORE each runner count"
   ],
   "season": {
-    "days": 118,
-    "picks": 209,
+    "days": 119,
+    "picks": 211,
     "lines": 247,
     "won": 74,
     "lost": 173,
-    "nr": 122,
+    "nr": 123,
     "staked": 125.77,
     "returned": 178.88,
     "bank": 63.11,
@@ -2984,6 +2984,14 @@
     "2027-01-01": {
       "picks": 1,
       "lines": 1,
+      "won": 0,
+      "staked": 0.0,
+      "returned": 0.0,
+      "bank_after": 63.11
+    },
+    "2027-01-02": {
+      "picks": 2,
+      "lines": 3,
       "won": 0,
       "staked": 0.0,
       "returned": 0.0,
